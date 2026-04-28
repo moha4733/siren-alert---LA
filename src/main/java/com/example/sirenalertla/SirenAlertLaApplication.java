@@ -10,9 +10,4 @@ public class SirenAlertLaApplication {
         SpringApplication.run(SirenAlertLaApplication.class, args);
     }
 
-
-
-    private String alan;
-
-
 }
